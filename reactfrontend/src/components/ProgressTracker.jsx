@@ -10,7 +10,7 @@ function ProgressTracker() {
 
   useEffect(() => {
     fetchCourses().then((data) => {
-      const course = data.find((c) => c.id === parseInt(id));
+      const course = data.find((c) => c._id === id);
       setCourse(course);
       setProgressValue(course?.progress?.[student] || 0);
     });

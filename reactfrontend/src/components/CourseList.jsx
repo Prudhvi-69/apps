@@ -19,12 +19,12 @@ function CourseList() {
     <div className="course-list">
       <h2>All Courses</h2>
       {courses.map((course) => (
-        <div key={course.id} className="course-card">
+        <div key={course._id} className="course-card">
           <h3>{course.title}</h3>
           <p>{course.description}</p>
-          <button onClick={() => handleEnroll(course.id)}>Enroll</button>
-          <button onClick={() => navigate(`/progress/${course.id}`)}>Progress</button>
-          <button onClick={() => navigate(`/quiz/${course.id}`)}>Take Quiz</button>
+          <button onClick={() => handleEnroll(course._id)}>Enroll</button>
+          <button onClick={() => navigate(`/progress/${course._id}`)}>Progress</button>
+          <button onClick={() => navigate(`/quiz/${course._id}`)}>Take Quiz</button>
         </div>
       ))}
     </div>

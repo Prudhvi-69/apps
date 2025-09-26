@@ -1,4 +1,4 @@
-const BASE_URL = "https://8080-eeffcfcabfdb331531831bccfaccecfone.premiumproject.examly.io/api/courses";
+const BASE_URL = "http://localhost:8080/api/courses";
 
 export async function fetchCourses() {
   const res = await fetch(BASE_URL);
